@@ -5,21 +5,21 @@ class Papr < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.0/papr-tui-aarch64-apple-darwin.tar.gz"
-      sha256 "116ec3c492d22475381bb1aec2d489d730ef4179431594af45c8a8351025ceb1"
+      sha256 "e76f8a5b7eb773e27c8acc57eff77022ffa5bc9267ae65270890eef02f98f5d9"
     end
     if Hardware::CPU.intel?
       url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.0/papr-tui-x86_64-apple-darwin.tar.gz"
-      sha256 "cdfeb244d9fa016220c28711b5299a48230d413d259ec33266d1f4d0a1e4855d"
+      sha256 "5e84cda3c816c1348efbeb48de0f7147b42c7054e95c9c9dc118bbc22fb90398"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.0/papr-tui-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0a62739fd86035ae89ff266927dacfcaeaeb3038c63ab91cc2de9a9d19663614"
+      sha256 "4f3c8731d24fc7a02b17fe3c24255553d410599f5201c7641be9cd88f931a34c"
     end
     if Hardware::CPU.intel?
       url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.0/papr-tui-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f317c4f0c9549951fd1e33fb15567fdf2c7fe000895711956098370722d39b5b"
+      sha256 "bb8290fd0485283006d88d956c1e87d2a8ab483c860aee492a410d29842e6fa2"
     end
   end
   license "MIT"
