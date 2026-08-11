@@ -1,25 +1,25 @@
 class Papr < Formula
-  desc "A keyboard-first terminal workspace for academic papers"
+  desc "A keyboard-first terminal workspace for researchers"
   homepage "https://github.com/AfrozSaqlain/Papr"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.0/papr-tui-aarch64-apple-darwin.tar.gz"
-      sha256 "e76f8a5b7eb773e27c8acc57eff77022ffa5bc9267ae65270890eef02f98f5d9"
+      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.1/papr-tui-aarch64-apple-darwin.tar.gz"
+      sha256 "f5648371546f0f6c0fa012f58737aad7d812d3e5262665f1b14959da211c58fd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.0/papr-tui-x86_64-apple-darwin.tar.gz"
-      sha256 "5e84cda3c816c1348efbeb48de0f7147b42c7054e95c9c9dc118bbc22fb90398"
+      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.1/papr-tui-x86_64-apple-darwin.tar.gz"
+      sha256 "325ad26e9b2c298ea6dd96573ee1665e8693f89eda75f57a601fb5df4fbd6444"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.0/papr-tui-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4f3c8731d24fc7a02b17fe3c24255553d410599f5201c7641be9cd88f931a34c"
+      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.1/papr-tui-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f176d75c451b659319bfc0903df786692b32647eb90459536fa6d918ad8d4040"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.0/papr-tui-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bb8290fd0485283006d88d956c1e87d2a8ab483c860aee492a410d29842e6fa2"
+      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.1/papr-tui-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3213ed679a2356ac6896f0bd1a1d6ecb9b91015e226d55f1a5643d9865b634a4"
     end
   end
   license "MIT"
@@ -48,10 +48,18 @@ class Papr < Formula
   end
 
   def install
-    bin.install "papr" if OS.mac? && Hardware::CPU.arm?
-    bin.install "papr" if OS.mac? && Hardware::CPU.intel?
-    bin.install "papr" if OS.linux? && Hardware::CPU.arm?
-    bin.install "papr" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "papr"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "papr"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "papr"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "papr"
+    end
 
     install_binary_aliases!
 
