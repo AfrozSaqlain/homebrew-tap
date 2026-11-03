@@ -1,25 +1,25 @@
 class Papr < Formula
   desc "A keyboard-first terminal workspace for researchers"
   homepage "https://github.com/AfrozSaqlain/Papr"
-  version "0.1.1"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.1/papr-tui-aarch64-apple-darwin.tar.gz"
-      sha256 "f5648371546f0f6c0fa012f58737aad7d812d3e5262665f1b14959da211c58fd"
+      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.2/papr-tui-aarch64-apple-darwin.tar.gz"
+      sha256 "4112eb3bf93ca14971d5e211a9dfc01413e72ddd92b59b20f6456d74a50b56ba"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.1/papr-tui-x86_64-apple-darwin.tar.gz"
-      sha256 "325ad26e9b2c298ea6dd96573ee1665e8693f89eda75f57a601fb5df4fbd6444"
+      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.2/papr-tui-x86_64-apple-darwin.tar.gz"
+      sha256 "b7205ed57d79d1e9cccd067872823241c12b0c0c7023e87cf13979957f48acd6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.1/papr-tui-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f176d75c451b659319bfc0903df786692b32647eb90459536fa6d918ad8d4040"
+      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.2/papr-tui-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "957f82ec2174ee2bfbd8293d3781edc258f8f2b825983f13cf9f0c94bd22b60c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.1/papr-tui-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3213ed679a2356ac6896f0bd1a1d6ecb9b91015e226d55f1a5643d9865b634a4"
+      url "https://github.com/AfrozSaqlain/Papr/releases/download/v0.1.2/papr-tui-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "599fa54d09f9f6a509830603b866de58d4a87e14c0ef7e4ce8a6f2f7fab2d046"
     end
   end
   license "MIT"
